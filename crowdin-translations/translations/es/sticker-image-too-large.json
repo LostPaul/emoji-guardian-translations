@@ -1,3 +1,3 @@
 {
-    "content": "La imagen {attachment_name} es demasiado grande. Las imágenes que se usarán para pasarlas a pegatinas no pueden ser mayor de 33554.432 Kb"
+    "content": "La imagen {attachment_name} es demasiado grande. Las imágenes que se usarán para pasarlas a pegatinas no pueden ser mayor de 512 Kb"
 }
