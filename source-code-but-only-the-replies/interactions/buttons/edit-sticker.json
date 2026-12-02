@@ -10,7 +10,7 @@
                         "type": 4,
                         "custom_id": "name",
                         "label": "client.language.get(locale, 'edit-sticker-buttons', 'modal.components', 'array[0].label')",
-                        "placeholder": "client.language.get(locale, 'edit-sticker-buttons', 'modal.components', 'array[1].placeholder')",
+                        "placeholder": "client.language.get(locale, 'edit-sticker-buttons', 'modal.components', 'array[0].placeholder')",
                         "value": "{modalValue}",
                         "style": 1,
                         "min_length": 2,
