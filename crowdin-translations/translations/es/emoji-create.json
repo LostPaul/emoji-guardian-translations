@@ -1,4 +1,4 @@
 {
-    "content": "Creaste el emoji {attachment_url}",
+    "content": "Creaste el emoji {emoji}",
     "reason": "Creado por {user_tag} ({user_id})"
 }

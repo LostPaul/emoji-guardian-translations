@@ -1,4 +1,4 @@
 {
-    "content": "{attachment_url} emojisini oluşturdun",
+    "content": "{emoji} emojisini oluşturdun",
     "reason": "{user_tag} ({user_id}) tarafından oluşturuldu"
 }
