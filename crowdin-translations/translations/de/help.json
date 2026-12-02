@@ -1,9 +1,9 @@
 {
-    "info_content": "Du kannst nur diese Nachricht und nicht das Embed sehen?\nLies dann das https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "Du kannst nur diese Nachricht und nicht das Embed sehen?\nLies dann das https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Informationen über \"{placeholder}\""
     },
-    "content": "Du kannst nur diese Nachricht und nicht das Embed sehen?\nLies dann das https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "Du kannst nur diese Nachricht und nicht das Embed sehen?\nLies dann das https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Emoji Guardian Hilfeseite",
         "fields": [
@@ -17,11 +17,11 @@
             },
             {
                 "name": "{emoji_support}Wie erhalte ich Support?",
-                "value": "> Du kannst [Support Server](https://discord.gg/EbBsuxVNYT) beitreten oder du kannst `Lost Paul#3453` oder `Danu#4422` anschreiben"
+                "value": "> Tritt dem [Support-Server](https://discord.gg/EbBsuxVNYT) bei und stell deine Frage dort."
             },
             {
                 "name": "{emoji_translate}Wie kann ich die Sprache des Bots ändern?",
-                "value": "> Du kannst die Sprache des Bots ändern, indem du den Befehl {languageSet} benutzst\n> Deine Sprache ist nicht dabei? Dann kannst du sie unter https://translate.emojiguardian.xyz/ übersetzen"
+                "value": "> Du kannst die Sprache des Bots ändern, indem du den Befehl {languageSet} benutzst\n> Deine Sprache ist nicht dabei? Dann kannst du sie unter https://translate.emojiguardian.com/ übersetzen"
             }
         ]
     },
@@ -60,5 +60,5 @@
     "no_desc": "Keine Beschreibung verfügbar",
     "no_perms": "Keine Berechtigungen erforderlich",
     "perms": "Berechtigungen:",
-    "mention": "Hallo {user_mention}, der Bot funktioniert nur mit Slash Befehlen, klicke auf {help}, um loszulegen.\nVeränder die Sprache des Bots mit {languageSet} zu deiner bevorzugten Sprache!\nErfahre mehr über die Slash Befehle hier: <https://emojiguardian.xyz/slash>"
+    "mention": "Hallo {user_mention}, der Bot funktioniert nur mit Slash Befehlen, klicke auf {help}, um loszulegen.\nVeränder die Sprache des Bots mit {languageSet} zu deiner bevorzugten Sprache!\nErfahre mehr über die Slash Befehle hier: <https://emojiguardian.com/slash>"
 }

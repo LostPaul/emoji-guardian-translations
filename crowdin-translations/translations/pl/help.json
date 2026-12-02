@@ -1,9 +1,9 @@
 {
-    "info_content": "Widzisz tylko tę wiadomość, a nie embed?\nW takim razie przeczytaj to https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "Widzisz tylko tę wiadomość, a nie embed?\nW takim razie przeczytaj to https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Informacje o \"{placeholder}\""
     },
-    "content": "Widzisz tylko dropdown i przyciski?\nW takim razie przeczytaj to https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "Widzisz tylko dropdown i przyciski?\nW takim razie przeczytaj to https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Strona pomocy Emoji Guardian",
         "fields": [
@@ -17,11 +17,11 @@
             },
             {
                 "name": "{emoji_support}Jak mogę uzyskać wsparcie?",
-                "value": "> Możesz dołączyć do [serwera wsparcia](https://discord.gg/EbBsuxVNYT) lub napisać w wiadomościach prywatnych do `Lost Paul#3453` lub `Danu#4422`"
+                "value": "> Dołącz do [serwera wsparcia](https://discord.gg/EbBsuxVNYT) i zadaj tam swoje pytanie."
             },
             {
                 "name": "{emoji_translate}Jak mogę zmienić język bota?",
-                "value": "> Możesz zmienić język bota używając polecenia {languageSet}\n> Twój język nie istnieje? Możesz zacząć tłumaczyć je na https://translate.emojiguardian.xyz/"
+                "value": "> Możesz zmienić język bota używając polecenia {languageSet}\n> Twój język nie istnieje? Możesz zacząć tłumaczyć je na https://translate.emojiguardian.com/"
             }
         ]
     },
@@ -60,5 +60,5 @@
     "no_desc": "Brak dostępnego opisu",
     "no_perms": "Nie są wymagane żadne uprawnienia",
     "perms": "Uprawnienia:",
-    "mention": "Hej {user_mention}, bot działa tylko z komendami slash, kliknij na {help}, aby zacząć.\nZmień język bota na swój preferowany za pomocą {languageSet}!\nDowiedz się więcej o komendach slash na stronie <https://emojiguardian.xyz/slash>"
+    "mention": "Hej {user_mention}, bot działa tylko z komendami slash, kliknij na {help}, aby zacząć.\nZmień język bota na swój preferowany za pomocą {languageSet}!\nDowiedz się więcej o komendach slash na stronie <https://emojiguardian.com/slash>"
 }

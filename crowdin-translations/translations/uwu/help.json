@@ -1,9 +1,9 @@
 {
-    "info_content": "you cawn onwy see thiws message awnd nowt the embed?\nthen wead thiws https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "you cawn onwy see thiws message awnd nowt the embed?\nthen wead thiws https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "infowmation abouwt \"{placeholder}\""
     },
-    "content": "you cawn onwy see the dwopdown awnd the buttons?\nthen wead thiws https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "you cawn onwy see the dwopdown awnd the buttons?\nthen wead thiws https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "emoji guawdian hewp page",
         "fields": [
@@ -17,11 +17,11 @@
             },
             {
                 "name": "{emoji_support}how cawn i get suppowt?",
-                "value": "> uwu cawn join [suppowt sewvew](https://discord.gg/EbBsuxVNYT) ow uwu cawn dm `wost pauw#3453` ow `danu#4422`"
+                "value": "> join the [suppowt sewvew](https://discord.gg/EbBsuxVNYT) and ask youw question thewe uwu"
             },
             {
                 "name": "{emoji_translate}how cawn i change the wanguage of the bot?",
-                "value": "> uwu cawn change the wanguage of the bot by using the command `/wanguage set`\n> youw wanguage isn't thewe? then uwu cawn stawt twanswating iwt at https://translate.emojiguardian.xyz/"
+                "value": "> uwu cawn change the wanguage of the bot by using the command `/wanguage set`\n> youw wanguage isn't thewe? then uwu cawn stawt twanswating iwt at https://translate.emojiguardian.com/"
             }
         ]
     },

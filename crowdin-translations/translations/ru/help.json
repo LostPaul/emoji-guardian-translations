@@ -1,9 +1,9 @@
 {
-    "info_content": "Вы можете видеть только это сообщение и не эмбед?\nТогда прочтите это https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "Вы можете видеть только это сообщение и не эмбед?\nТогда прочтите это https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Информация о \"{placeholder}\""
     },
-    "content": "Вы можете видеть только меню с выбором и кнопки?\nТогда прочтите это https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "Вы можете видеть только меню с выбором и кнопки?\nТогда прочтите это https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Страница помощи Emoji Guardian",
         "fields": [
@@ -17,7 +17,7 @@
             },
             {
                 "name": "{emoji_support}Как я могу получить поддержку?",
-                "value": "> Вы можете присоединиться к [серверу поддержки](https://discord.gg/EbBsuxVNYT) или вы можете написать в ЛС `Lost Paul#3453` или `Danu#4422`"
+                "value": "> Присоединяйтесь к [серверу поддержки](https://discord.gg/EbBsuxVNYT) и задайте там свой вопрос."
             },
             {
                 "name": "{emoji_translate}Как я могу изменить язык бота?",
@@ -60,5 +60,5 @@
     "no_desc": "No description available",
     "no_perms": "No permissions required",
     "perms": "Permissions:",
-    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.xyz/slash>"
+    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.com/slash>"
 }

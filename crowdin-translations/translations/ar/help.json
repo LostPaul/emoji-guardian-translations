@@ -1,9 +1,9 @@
 {
-    "info_content": "يمكنك فقط رؤية هذه الرسالة وليس المضمنة؟\nثم اقرأ هذا https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "يمكنك فقط رؤية هذه الرسالة وليس المضمنة؟\nثم اقرأ هذا https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "معلومات عن \"{placeholder}\""
     },
-    "content": "يمكنك فقط رؤية هذه الرسالة وليس المضمنة؟\nثم اقرأ هذا https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "يمكنك فقط رؤية هذه الرسالة وليس المضمنة؟\nثم اقرأ هذا https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "صفحة تعليمات Emoji Guardian \n",
         "fields": [
@@ -17,7 +17,7 @@
             },
             {
                 "name": "{emoji_support}كيف يمكنني الحصول على الدعم؟",
-                "value": "> يمكنك الانضمام إلى [خادم الدعم](https://discord.gg/EbBsuxVNYT) أو يمكنك التواصل بالخاص مع`Lost Paul#3453' أو `Danu#4421`"
+                "value": "> انضم إلى [خادم الدعم](https://discord.gg/EbBsuxVNYT) واطرح سؤالك هناك."
             },
             {
                 "name": "{emoji_translate}كيف يمكنني تغيير لغة البوت؟",
@@ -60,5 +60,5 @@
     "no_desc": "لا يوجد وصف متاح",
     "no_perms": "لا توجد أذونات مطلوبة",
     "perms": "الصلاحيات:",
-    "mention": "مرحبا {user_mention}، البوت يعمل فقط مع الأوامر `/`، انقر على {help} للبدء.\nغيّر لغة البوت إلى لغتك المفضلة مع {languageSet}!\nاعرف المزيد عن الأوامر الساطعة في <https://emojiguardian.xyz/slash>"
+    "mention": "مرحبا {user_mention}، البوت يعمل فقط مع الأوامر `/`، انقر على {help} للبدء.\nغيّر لغة البوت إلى لغتك المفضلة مع {languageSet}!\nاعرف المزيد عن الأوامر الساطعة في <https://emojiguardian.com/slash>"
 }

@@ -1,9 +1,9 @@
 {
-    "info_content": "Možete vidjeti samo ovu poruku, a ne i embed?\nPročitajte ovo https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "Možete vidjeti samo ovu poruku, a ne i embed?\nPročitajte ovo https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Informacije o \"{placeholder}\""
     },
-    "content": "Možete vidjeti samo padajući izbornik i gumbe?\nPročitajte ovo https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "Možete vidjeti samo padajući izbornik i gumbe?\nPročitajte ovo https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Stranica za pomoć",
         "fields": [
@@ -17,11 +17,11 @@
             },
             {
                 "name": "{emoji_support}Kako mogu dobiti podršku?",
-                "value": "> Možete se pridružiti [serveru za podršku](https://discord.gg/EbBsuxVNYT) ili možete poslati DM `Lost Paul#3453` ili `Danu#4422`"
+                "value": "> Pridružite se [serveru za podršku](https://discord.gg/EbBsuxVNYT) i postavite svoje pitanje tamo."
             },
             {
                 "name": "{emoji_translate}Kako mogu promijeniti jezik bota?",
-                "value": "> Jezik bota možete promijeniti pomoću naredbe {languageSet}\n> Vaš jezik nije tamo? Možete početi prevoditi na https://translate.emojiguardian.xyz/"
+                "value": "> Jezik bota možete promijeniti pomoću naredbe {languageSet}\n> Vaš jezik nije tamo? Možete početi prevoditi na https://translate.emojiguardian.com/"
             }
         ]
     },
@@ -60,5 +60,5 @@
     "no_desc": "Opis nije dostupan",
     "no_perms": "Nisu potrebne nikakve dozvole",
     "perms": "Permissions:",
-    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.xyz/slash>"
+    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.com/slash>"
 }

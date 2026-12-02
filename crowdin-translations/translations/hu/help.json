@@ -1,9 +1,9 @@
 {
-    "info_content": "Csak ezt az üzenetet látja, de a beágyazást nem?\nOlvasson utána az alábbi linken, hogy mitől lehet ez https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "Csak ezt az üzenetet látja, de a beágyazást nem?\nOlvasson utána az alábbi linken, hogy mitől lehet ez https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Információ az alábbiról \"{placeholder}\""
     },
-    "content": "Csak a legördülő listát és a gombokat látja?\nOlvasson utána az alábbi linken, hogy mitől lehet ez https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "Csak a legördülő listát és a gombokat látja?\nOlvasson utána az alábbi linken, hogy mitől lehet ez https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Emoji Guardian súgóoldal",
         "fields": [
@@ -17,11 +17,11 @@
             },
             {
                 "name": "{emoji_support}Hogyan kérhetek segítséget?",
-                "value": "> Lépjen be a [support szerverre](https://discord.gg/EbBsuxVNYT) vagy írjon rá `Lost Paul#3453` -ra vagy `Danu#4422` -ra/re"
+                "value": "> Lépjen be a [support szerverre](https://discord.gg/EbBsuxVNYT), és tegye fel ott a kérdését."
             },
             {
                 "name": "{emoji_translate}Hogyan tudom megváltoztatni a bot nyelvét?",
-                "value": "> A bot nyelvét a {languageSet} paranccsal módosíthatja\n> Nem találja a nyelvét? Kezdje el a fordítását a https://translate.emojiguardian.xyz/ oldalon"
+                "value": "> A bot nyelvét a {languageSet} paranccsal módosíthatja\n> Nem találja a nyelvét? Kezdje el a fordítását a https://translate.emojiguardian.com/ oldalon"
             }
         ]
     },
@@ -60,5 +60,5 @@
     "no_desc": "Leírás nem elérhető",
     "no_perms": "Nem igényel jogosultságot",
     "perms": "Jogosultságok:",
-    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.xyz/slash>"
+    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.com/slash>"
 }

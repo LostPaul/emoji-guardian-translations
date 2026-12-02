@@ -1,9 +1,9 @@
 {
-    "info_content": "Itong mensahe lang ba ang nakikita mo at hindi ang embed?\nBasahin ang https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "Itong mensahe lang ba ang nakikita mo at hindi ang embed?\nBasahin ang https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Impormasyon tungkol sa \"{placeholder}\""
     },
-    "content": "Ang dropdown at mga boton lang ba ang nakikita?\nBasahin ang https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "Ang dropdown at mga boton lang ba ang nakikita?\nBasahin ang https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Pahina ng Tulong ng Emoji Guardian",
         "fields": [
@@ -17,11 +17,11 @@
             },
             {
                 "name": "{emoji_support}How can I get support?",
-                "value": "> You can join [support server](https://discord.gg/EbBsuxVNYT) or you can DM `Lost Paul#3453` or `Danu#4422`"
+                "value": "> Join the [support server](https://discord.gg/EbBsuxVNYT) and ask your question there."
             },
             {
                 "name": "{emoji_translate}How can I change the language of the bot?",
-                "value": "> You can change the language of the bot by using the command {languageSet}\n> Your language isn't there? Then you can start translating it at https://translate.emojiguardian.xyz/"
+                "value": "> You can change the language of the bot by using the command {languageSet}\n> Your language isn't there? Then you can start translating it at https://translate.emojiguardian.com/"
             }
         ]
     },
@@ -60,5 +60,5 @@
     "no_desc": "No description available",
     "no_perms": "No permissions required",
     "perms": "Permissions:",
-    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.xyz/slash>"
+    "mention": "Hey {user_mention}, the bot only works with slash commands, click on {help} to get started.\nChange the language of the bot to your preferred language with {languageSet}!\nLearn more about slash commands at <https://emojiguardian.com/slash>"
 }

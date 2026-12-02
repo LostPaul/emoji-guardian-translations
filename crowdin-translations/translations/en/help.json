@@ -1,9 +1,9 @@
 {
-    "info_content": "You can only see this message and not the embed?\nThen read this https://docs.emojiguardian.xyz/troubleshooting",
+    "info_content": "You can only see this message and not the embed?\nThen read this https://docs.emojiguardian.com/troubleshooting",
     "info": {
         "title": "Information about \"{placeholder}\""
     },
-    "content": "You can only see the dropdown and the buttons?\nThen read this https://docs.emojiguardian.xyz/troubleshooting",
+    "content": "You can only see the dropdown and the buttons?\nThen read this https://docs.emojiguardian.com/troubleshooting",
     "embed": {
         "title": "Emoji Guardian Help Page",
         "fields": [
@@ -17,7 +17,7 @@
             },
             {
                 "name": "{emoji_support}How can I get support?",
-                "value": "> You can join [support server](https://discord.gg/EbBsuxVNYT) or you can DM `Lost Paul#3453` or `Danu#4422`"
+                "value": "> Join the [support server](https://discord.gg/EbBsuxVNYT) and ask your question there."
             }
         ]
     },
