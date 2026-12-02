@@ -8,7 +8,7 @@
                     "type": 2,
                     "label": "client.language.get(locale, 'report', 'components', 'array[0].label')",
                     "style": 1,
-                    "custom_id": "[\"report server,\"]"
+                    "custom_id": "[\"report server\"]"
                 },
                 {
                     "type": 2,
