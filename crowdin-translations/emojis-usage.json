@@ -1,0 +1,29 @@
+{
+    "title": "Emoji usage",
+    "views": {
+        "overview": "Overview",
+        "most": "Most used",
+        "least": "Least used",
+        "unused": "Not used"
+    },
+    "periods": {
+        "7": "Last 7 days",
+        "30": "Last 30 days",
+        "90": "Last 90 days",
+        "365": "Last 365 days"
+    },
+    "total": "Total uses: {count}",
+    "used": "Emojis used: {count} of {total}",
+    "since": "Counting started on {date}.",
+    "last_used": "last used on {date}",
+    "added": "added on {date}",
+    "more": "and {count} more",
+    "nothing_used": "No emoji was used in this time.",
+    "everything_used": "Every emoji was used in this time.",
+    "no_emojis": "This server has no emojis.",
+    "counts_reactions": "Only reactions are counted, not emojis in messages.",
+    "counts_messages": "Reactions and emojis in messages are counted.",
+    "page": "Page {page} of {pages}",
+    "back": "Back",
+    "next": "Next"
+}

@@ -223,6 +223,34 @@
                     ]
                 }
             ]
+        },
+        {
+            "name": "usage",
+            "description": "See which emojis are used the most, the least or not at all",
+            "options": [
+                {
+                    "name": "period",
+                    "description": "How far back uses are counted (default: the last 30 days)",
+                    "choices": [
+                        {
+                            "name": "Last 7 days"
+                        },
+                        {
+                            "name": "Last 30 days"
+                        },
+                        {
+                            "name": "Last 90 days"
+                        },
+                        {
+                            "name": "Last 365 days"
+                        }
+                    ]
+                },
+                {
+                    "name": "hidden",
+                    "description": "Hide the message from other users"
+                }
+            ]
         }
     ]
 }
