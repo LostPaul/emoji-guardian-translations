@@ -1,0 +1,10 @@
+{
+    "name": "activity",
+    "description": "Öffne Emoji Guardian in Discord: die Emojis dieses Servers, Discover und das Studio.",
+    "options": [
+        {
+            "name": "versteckt",
+            "description": "Ohne Einladung im Chat starten"
+        }
+    ]
+}
