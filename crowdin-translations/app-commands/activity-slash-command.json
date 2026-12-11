@@ -1,6 +1,6 @@
 {
     "name": "activity",
-    "description": "Open Emoji Guardian in Discord: this server's emojis, Discover and the Studio.",
+    "description": "Open Emoji Guardian in Discord: this server's emojis and the Studio.",
     "options": [
         {
             "name": "hidden",

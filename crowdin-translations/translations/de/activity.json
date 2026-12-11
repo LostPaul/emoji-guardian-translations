@@ -1,7 +1,7 @@
 {
     "title": "Emoji Guardian",
-    "description": "Sieh dir die Emojis dieses Servers an, finde Emoji-Server in Discover und mach neue Emojis im Studio. Alle hier können mitmachen.",
-    "description_elsewhere": "Finde Emoji-Server in Discover und mach neue Emojis im Studio. Alle hier können mitmachen.",
+    "description": "Sieh dir die Emojis dieses Servers an und mach neue Emojis im Studio. Alle hier können mitmachen.",
+    "description_elsewhere": "Mach neue Emojis im Studio. Alle hier können mitmachen.",
     "button": "Öffnen",
     "not_available": "Die Activity von Emoji Guardian kann hier gerade nicht starten. Versuch es mit dem Raketen-Symbol neben dem Nachrichtenfeld."
 }
